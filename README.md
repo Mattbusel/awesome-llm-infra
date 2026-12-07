@@ -80,6 +80,7 @@ Structured logs, traces and metrics for LLM workloads.
 - ⭐ [**llm-trace**](https://github.com/Mattbusel/llm-trace) - Single-header C++17 RAII spans with model, token and cost attributes and OTLP-style JSON export. `C++`
 - ⭐ [**llm-log**](https://github.com/Mattbusel/llm-log) - Single-header C++17 JSONL logger for LLM calls: model, tokens, cost and latency per call. `C++`
 - [**langfuse**](https://github.com/langfuse/langfuse) - Open-source LLM observability: traces, prompt management, evaluations and cost tracking; self-hostable. `TypeScript`
+- [**free-llm-api-hub**](https://github.com/pacocartones/free-llm-api-hub) - Dated dataset of LLM API free tiers and trial credits (limits, card requirement, OpenAI-compatible base URLs), published as JSON, CSV and a read-only MCP server. `JavaScript`
 - [**helicone**](https://github.com/Helicone/helicone) - Observability proxy in front of OpenAI-compatible endpoints with latency, cost and error dashboards. `TypeScript`
 - [**phoenix**](https://github.com/Arize-ai/phoenix) - Arize's open-source tool for LLM traces, retrieval quality and evaluations. `Python`
 - [**opentelemetry-rust**](https://github.com/open-telemetry/opentelemetry-rust) - Official OpenTelemetry SDK for Rust: traces, metrics and logs. `Rust`
