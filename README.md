@@ -44,6 +44,7 @@ Provider SDKs and abstraction layers for model-agnostic applications.
 - [**anthropic-sdk-python**](https://github.com/anthropics/anthropic-sdk-python) - Official Python SDK for the Anthropic API: sync and async, streaming, tool use, vision. `Python`
 - [**openai-node**](https://github.com/openai/openai-node) - Official Node.js/TypeScript SDK for OpenAI. `TypeScript`
 - [**litellm**](https://github.com/BerriAI/litellm) - One OpenAI-compatible interface and proxy for 100+ providers, with fallbacks and cost tracking. `Python`
+- [**kunavo-ai-sdk-provider**](https://github.com/cooldk/kunavo-ai-sdk-provider) - MIT provider for AI SDK 7 with text streaming and asynchronous image/video task polling; requires a Kunavo API key and prepaid balance. `TypeScript`
 
 ---
 
