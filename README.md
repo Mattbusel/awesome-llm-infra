@@ -83,6 +83,7 @@ Structured logs, traces and metrics for LLM workloads.
 - [**free-llm-api-hub**](https://github.com/pacocartones/free-llm-api-hub) - Dated dataset of LLM API free tiers and trial credits (limits, card requirement, OpenAI-compatible base URLs), published as JSON, CSV and a read-only MCP server. `JavaScript`
 - [**helicone**](https://github.com/Helicone/helicone) - Observability proxy in front of OpenAI-compatible endpoints with latency, cost and error dashboards. `TypeScript`
 - [**phoenix**](https://github.com/Arize-ai/phoenix) - Arize's open-source tool for LLM traces, retrieval quality and evaluations. `Python`
+- [**uncoil**](https://uncoil.dev) - Hosted tracing for AI agents with per-run steps, tool calls, model calls, token costs and failures; TypeScript and Python SDKs, EU region and a free tier. `TypeScript`
 - [**opentelemetry-rust**](https://github.com/open-telemetry/opentelemetry-rust) - Official OpenTelemetry SDK for Rust: traces, metrics and logs. `Rust`
 - [**tracing**](https://github.com/tokio-rs/tracing) - Structured, async-aware tracing for the Tokio ecosystem. `Rust`
 
