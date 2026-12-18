@@ -130,6 +130,7 @@ Latency testing, quality metrics and systematic evaluation.
 - [**ragas**](https://github.com/vibrantlabsai/ragas) - Evaluation metrics for RAG pipelines: faithfulness, relevancy, context precision and recall. `Python`
 - [**lm-evaluation-harness**](https://github.com/EleutherAI/lm-evaluation-harness) - EleutherAI's standard benchmark suite (MMLU, HellaSwag, GSM8K and hundreds more). `Python`
 - [**evals**](https://github.com/openai/evals) - OpenAI's framework and registry for model evaluations. `Python`
+- [**agentest**](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic checks of recorded agent traces (OpenTelemetry GenAI), covering tool calls, approvals and reply claims, with no LLM judge. `Python`
 
 ---
 
